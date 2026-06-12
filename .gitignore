@@ -1,0 +1,27 @@
+# Папки с компиляцией
+bin/
+obj/
+
+# Папки пользователя VS
+.vs/
+.vscode/
+
+# Файлы настроек пользователя
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Результаты отладки
+Debug/
+Release/
+*.exe
+*.dll
+*.pdb
+
+# Файлы логов
+*.log
+*.tmp
+
+# Папки развертывания
+publish/
